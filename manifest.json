@@ -1,0 +1,509 @@
+{
+  "format": "dsh-git-backup/v1",
+  "createdAt": "2026-11-28T03:01:37.764Z",
+  "profile": "web",
+  "machine": "DESKTOP-O7SU01A",
+  "dshVersion": null,
+  "selection": {
+    "version": 1,
+    "modules": {
+      "skills": true,
+      "plugins": true,
+      "config": true
+    },
+    "exclude": {
+      "skills": [],
+      "plugins": [],
+      "config": []
+    }
+  },
+  "generatedBy": "dsh-git-backup",
+  "modules": {
+    "skills": {
+      "label": "技能",
+      "files": 62,
+      "bytes": 8445474,
+      "count": 12
+    },
+    "plugins": {
+      "label": "插件",
+      "files": 3,
+      "bytes": 16429,
+      "count": 3
+    },
+    "config": {
+      "label": "配置",
+      "files": 1,
+      "bytes": 24028,
+      "count": 1
+    }
+  },
+  "totals": {
+    "files": 66,
+    "bytes": 8485931
+  },
+  "files": [
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/SKILL.md",
+      "size": 9690,
+      "sha256": "1b9d6e487820a1a8f700745ea424f88bd89ef9d7ae9ef28fe8904919a8017f09"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/__pycache__/extract.cpython-312.pyc",
+      "size": 11659,
+      "sha256": "fc2a1388e16ed48b4b5b7e10b5e6753b180911af67e8ee30e403ff2cd157dce1"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/__pycache__/verify_numbers.cpython-312.pyc",
+      "size": 3872,
+      "sha256": "b755f8d24ac458f21ff4244a588d1430bd63c7c60c36c4749d0eb7b7c5114e78"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/audio.mjs",
+      "size": 12031,
+      "sha256": "85a937a154fbb1c213214caeb4a1d6817ecd903c76572e80f535d232c66fbc9b"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/cover.mjs",
+      "size": 8284,
+      "sha256": "b03e994ece6163ba0f9e1b500d67fac16529ee6176e9c5054fd8927900db3d34"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/engine.mjs",
+      "size": 14045,
+      "sha256": "e9ddca8d1385a420aec51fbef23221d355e0913ca8810c442deb4e7719df20b1"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/episode.config.mjs",
+      "size": 1380,
+      "sha256": "36b60bf154c032f9c0430ca8b58e218b86aec83898c00fa893289aae96c88f8a"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/extract.py",
+      "size": 6788,
+      "sha256": "75f21a91b9bf3fe996e4e8c798bbb07f669e4b93093cd796d6047ad9ac3df5d9"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/gen_cues.mjs",
+      "size": 3564,
+      "sha256": "ea09fbdd04a7768d5f5e1a7a154d174cae517fa74d7a242accbbb96c07660f50"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/mux.mjs",
+      "size": 786,
+      "sha256": "98174d5132c91c574260cc5acd1e32cc2dbf3418151b8ff17cb372df1a3756ed"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/pipeline.mjs",
+      "size": 2846,
+      "sha256": "9fc7ee5b683438bedfd6f36c8ea54be24c0fb43d1ca74dda5059fef20491ea36"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/qc.mjs",
+      "size": 4395,
+      "sha256": "8c9869d4392457f21b35be05bdc0894baca754ab9d2db5ccdaa98d8a53ebdf49"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/render.mjs",
+      "size": 2440,
+      "sha256": "566abdf3d99843a4fb42d21c5e46fe12e0b57f514b135b51553e2850406fa1f1"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "episode-video-pipeline/scripts/verify_numbers.py",
+      "size": 2397,
+      "sha256": "d58e20a1950ebc3f1129385a9b3055aecbc7b22cdffbb88ad96e6c4ba90a9f74"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "html_content_extract/SKILL.md",
+      "size": 3374,
+      "sha256": "6a416d1001cb59d9d3aa31afd9da69a41cce6d74b71a1077c81a693e9a539c94"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "html_content_extract/scripts/__pycache__/extract_chapters.cpython-312.pyc",
+      "size": 7876,
+      "sha256": "5d1f654c916d367b01518a9dd9db68879e8bd0c956b1551448061b887d915b5e"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "html_content_extract/scripts/extract_chapters.py",
+      "size": 5144,
+      "sha256": "d4dda6a082dee615eea136474330d4f95b7827743dadca4087944217e74ec954"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "html_content_extract/skill.yaml",
+      "size": 297,
+      "sha256": "2b0fafe4368e9209973bd3fbe4ba33241a02ee8190f580b1986b54108fe09869"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "obsidian-memory/SKILL.md",
+      "size": 1736,
+      "sha256": "f6ac0b29b921cdc663226f222e5180c008855c5746b6b36d8e717a49a7bd2756"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/SKILL.md",
+      "size": 11247,
+      "sha256": "d4e200fee815f494974c4640f70bd3526434305bc9465d750cb2bedef26254f3"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/references/pipeline.md",
+      "size": 3018,
+      "sha256": "07b0d1e5107e837e26e77f4b00eeec99fd2843f671929f8b3e2ae2b767e06ba3"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/references/pitfalls.md",
+      "size": 3586,
+      "sha256": "4c5d1ac2bae1012df91a2a541b6f513baa5fa58eea929efd026ed9dd2221c37f"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/references/qc-checklist.md",
+      "size": 1621,
+      "sha256": "d6ce72dd115cf6f82c6d21ddbe6f1b7f270232f5b7854ef414bdaae9f74fa8b4"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/references/storyboard-template.md",
+      "size": 2699,
+      "sha256": "73dd11809bf4c5139abbd117039a4ae9f4e6175340b239098b41f335da2a6fe8"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/scripts/audio.mjs",
+      "size": 12172,
+      "sha256": "9174f3ecc4cb0ab8ad65fff147c1c9a9ca3cbd870dcf817046e0cc0242458eb8"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/scripts/gen_cues.mjs",
+      "size": 3863,
+      "sha256": "8afd216d2362c6953917f8169725e3ad8f3177c1cb1503b02ed4b5c38361ca6f"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/scripts/qc.mjs",
+      "size": 3041,
+      "sha256": "5e26b17aac5b89ea8874d796eec37aa51bd9873bb5fd492404c15f5f835e6692"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "vertical-short-video/scripts/render_example.mjs",
+      "size": 49996,
+      "sha256": "704a7dd5b8057c49a59844f71e330be3ad263fb4b6081d880e18007371c69aa1"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-audit/SKILL.md",
+      "size": 3913,
+      "sha256": "d5c6729699571bd0dd805d72ba727a0a363cd2e00c695ea6e71adbb91b9e2b62"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-audit/references/发布前检查清单.md",
+      "size": 6435,
+      "sha256": "663f99341e69ce6423f294f9dd2d7f734a6aff8533c3ccaf59a4e73acd3b3db8"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-audit/references/报告模板.md",
+      "size": 2231,
+      "sha256": "d2efd246eb8e4dcab8bd8b244d2d3ae2aa6669a35031234ad4a85de2ec2c2930"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-audit/references/视频审查SOP.md",
+      "size": 3467,
+      "sha256": "b536677e9d26985bc89e22b1f8ee6f3bbc4690d0de38fed9ea9196c170577a2e"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-audit/references/过审标准.md",
+      "size": 3986,
+      "sha256": "aad77b4b5e2dcd791b5bbb7c2313e42fbfbe70385d07e3376658afe490df5768"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-audit/scripts/audit_video.py",
+      "size": 8520,
+      "sha256": "3131e71d5ca9d0c50909c72528d2c5a380f0c8801fb97a508d29e40ccd53998e"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-script-gate/SKILL.md",
+      "size": 5469,
+      "sha256": "fecaeb63bdbea8f41739414d174456dd961a238d7b7be510a3e8ebb4d3f4881a"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-script-gate/references/三段式结构框架.md",
+      "size": 7459,
+      "sha256": "715322b31e5f62526eccb2a50dbb82bf6702b0deac6f0284b4435549c8c9cf0e"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-script-gate/references/扣分改写对照表.md",
+      "size": 4320,
+      "sha256": "f42faaa48b6cb06964f4dbf6b29533bb456c7b4ed60f535d0e76da8e5d320b51"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-script-gate/references/文案评分量表.md",
+      "size": 7831,
+      "sha256": "99af23969a03c0c7fb84123ae2b0a88b135f0ceb2f1118be433342febe6c5c54"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "video-script-gate/scripts/score_script.py",
+      "size": 20354,
+      "sha256": "730d7174ca052ad2b3eb1cdf2ce73942c1c53719c0300748581c020f1df9c794"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": "wan3-pe/SKILL.md",
+      "size": 23178,
+      "sha256": "c7b22d8bf902131b3c399a7c5519c158e9ebf7582a76b7e8ef6567a018ee3649"
+    },
+    {
+      "module": "config",
+      "root": "profile",
+      "path": "cordis.patch.yml",
+      "size": 24028,
+      "sha256": "488738437813e858d41e8173b312af2036426694c8f74733a43e17c5d360b128"
+    },
+    {
+      "module": "plugins",
+      "root": "profile",
+      "path": "package.json",
+      "size": 1583,
+      "sha256": "16d85714c361cf8221c22dff0ac3e0695a076dd477efc69e67725481809da3f8"
+    },
+    {
+      "module": "plugins",
+      "root": "profile",
+      "path": "pnpm-lock.yaml",
+      "size": 14628,
+      "sha256": "988a74a1a155322cde0fa776b39b2fd1d3cb8e6fd1c4edbd63b44910ddf010c7"
+    },
+    {
+      "module": "plugins",
+      "root": "profile",
+      "path": "pnpm-workspace.yaml",
+      "size": 218,
+      "sha256": "cad64a97cfa7de648a96cad08d2fd973a40f4c2f27153c67b835579d4aa8783c"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "autoglm-browser-agent/SKILL.md",
+      "size": 56296,
+      "sha256": "07101ba0579856a31fdc5f604e9a9869b13da925b27723ebc63bc3564c07ae75"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "autoglm-browser-agent/dist/autoglm-browser-service.exe",
+      "size": 7907328,
+      "sha256": "2411871b8163f1b68089ed35aaf647c8b776e29d855fe035578bf86bf327eda9"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "hindsight-coding-agent/SKILL.md",
+      "size": 83037,
+      "sha256": "fbd36ff0d1445b804a7b57107ed26ec5c890ace32d51b38c6687aacdff32c3f3"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "wechat-article-images/SKILL.md",
+      "size": 4069,
+      "sha256": "490316e30c6899a864013a6f475d21ff1e87db70e7758c85d87e6f8d6a3a8aba"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "wechat-article-images/scripts/__pycache__/download_images.cpython-312.pyc",
+      "size": 9363,
+      "sha256": "af7f17a81505c10593e4772cd484e745cb477473f8cd3c39f29cef2395ef67c7"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "wechat-article-images/scripts/download_images.py",
+      "size": 6206,
+      "sha256": "85f8419ea39aa1ca2de657ecc35f5b33375a094d1c32775f9528d1d4795f1c1d"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "wechat-article-showcase/SKILL.md",
+      "size": 6206,
+      "sha256": "b4d9276aa6009a7a63c10f953f7e907fbbcba308d2c49ec8e73f2b5569a9765c"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "wechat-article-showcase/assets/page_template.html",
+      "size": 9937,
+      "sha256": "ee678ce39e3d52d41d1b314911ab29d88e0c532089a1da2d2ec400aaee852db4"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "wechat-article-showcase/scripts/wx_pipeline.py",
+      "size": 7362,
+      "sha256": "1e015d059ca31ce1db1480375d0f55b86617bfe9cb0ef1dbf20b05751d296f2f"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/._SKILL.md",
+      "size": 163,
+      "sha256": "8368886b7d5e105782cabd07d2ed097e098063e7d2635a1616c17b8dcf1de6b3"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/._references",
+      "size": 163,
+      "sha256": "8368886b7d5e105782cabd07d2ed097e098063e7d2635a1616c17b8dcf1de6b3"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/SKILL.md",
+      "size": 9933,
+      "sha256": "c28d0d3c796e6f5831328d71967d9ea2ba9a072951e9c2fed000aaeb1404e8ad"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/._account-trend-fields.md",
+      "size": 163,
+      "sha256": "8368886b7d5e105782cabd07d2ed097e098063e7d2635a1616c17b8dcf1de6b3"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/._cli-reference.md",
+      "size": 163,
+      "sha256": "8368886b7d5e105782cabd07d2ed097e098063e7d2635a1616c17b8dcf1de6b3"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/._errors-and-limits.md",
+      "size": 163,
+      "sha256": "8368886b7d5e105782cabd07d2ed097e098063e7d2635a1616c17b8dcf1de6b3"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/._platform-and-status.md",
+      "size": 163,
+      "sha256": "8368886b7d5e105782cabd07d2ed097e098063e7d2635a1616c17b8dcf1de6b3"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/._works-fields.md",
+      "size": 163,
+      "sha256": "8368886b7d5e105782cabd07d2ed097e098063e7d2635a1616c17b8dcf1de6b3"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/account-trend-fields.md",
+      "size": 15143,
+      "sha256": "be57a0cd831f726a7beb190ebb632b11d6b9dc78e7759a67acdefc1968620231"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/cli-reference.md",
+      "size": 11641,
+      "sha256": "412c949ac9d4f5c1698b0c999b1631da93461e4e1936ce9ca569078dc52de13f"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/errors-and-limits.md",
+      "size": 5516,
+      "sha256": "03825e9dbe0fc305443b84470fc5bac2719729ad2e80a91b7dc64368f68a5526"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/platform-and-status.md",
+      "size": 9233,
+      "sha256": "781e29c413d79b36ccf57b528cba87d63775a18a61902fe98a57a0590c7970c9"
+    },
+    {
+      "module": "skills",
+      "root": "skills",
+      "path": "xdy-cli/references/works-fields.md",
+      "size": 12053,
+      "sha256": "1c31df3119bae461ef426110764406163de976fda401889c2b58f6d0afe15c12"
+    }
+  ]
+}

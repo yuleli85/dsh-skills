@@ -1,0 +1,8 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+
+onlyBuiltDependencies:
+  - "dsh-video-replica@https://codeload.github.com/limomss-dunang/dsh-video-replica/tar.gz/f42757e84ae30f6ae53e8c11e83f35ff5fdde830"
