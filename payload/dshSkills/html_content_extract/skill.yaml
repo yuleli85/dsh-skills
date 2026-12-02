@@ -1,4 +1,4 @@
-name: "html_content_extract"
+name: "html-content-extract"
 title: "HTML Content Extract"
 description: "Extract selected chapters from an HTML document into a new file that preserves the original HTML format and styling, with optional chapter and subsection renumbering."
 category: "Work and knowledge"

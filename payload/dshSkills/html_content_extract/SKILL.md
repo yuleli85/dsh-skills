@@ -1,3 +1,8 @@
+---
+name: html-content-extract
+description: Extract selected chapters from an HTML document into a new file that preserves the original HTML format and styling, with optional chapter and subsection renumbering. Use when the user gives an episode HTML document and asks to keep only certain chapters, extract a chapter range, or renumber chapters before making a video.
+---
+
 # HTML Content Extract
 
 Extract selected chapters from an HTML document and deliver a new file that keeps the original HTML format, styling and layout.

@@ -99,6 +99,24 @@
                   multiplier: 0
                   displayMode: replace
                 priority: 200
+              - id: hy4-flash-free-trial-202612
+                source: promotion
+                modelIds:
+                  - hy4flash-free
+                badge:
+                  label: 限时免费
+                  color: "#FF0000"
+                  display: activeOnly
+                hover:
+                  textZh: 12月1日–12月31日，每日赠送免费额度，订阅用户享更高配额。
+                schedule:
+                  timezone: Asia/Shanghai
+                  validFrom: 1796054400000
+                  validUntil: 1798732800000
+                discount:
+                  multiplier: 0
+                  displayMode: replace
+                priority: 200
           - id: hy4flash
             name: Hy4 flash
             contextWindow: 960000
@@ -563,8 +581,8 @@
                     - start: 0:00
                       end: 23:59
                 priority: 50
-          - id: step-5-preview
-            name: Step-5-Preview
+          - id: step-5
+            name: Step-5
             contextWindow: 1000000
             maxTokens: 64000
             creditMultiplier: 0.33
@@ -574,6 +592,8 @@
                 - low
                 - medium
                 - high
+                - xhigh
+                - max
               defaultEffort: high
               canDisableThinking: false
             descriptionZh: 阶跃 StepFun 面向真实任务的新一代旗舰基模
@@ -598,6 +618,22 @@
             descriptionEn: Flagship reasoning model for professional, long-horizon, and
               complex workflows, with advanced research and cybersecurity
               capabilities.
+            supportsToolCall: true
+          - id: step-5-preview
+            name: Step-5-Preview
+            contextWindow: 1000000
+            maxTokens: 64000
+            creditMultiplier: 0.33
+            supportsImages: true
+            reasoning:
+              supportedEfforts:
+                - low
+                - medium
+                - high
+              defaultEffort: high
+              canDisableThinking: false
+            descriptionZh: 阶跃 StepFun 面向真实任务的新一代旗舰基模
+            descriptionEn: StepFun's flagship model, built for agents that do real work.
             supportsToolCall: true
         enabledModelIds: []
         imageModelIds: []
@@ -651,3 +687,14 @@
         models:
           - id: spark-x2.6
             name: spark-x2.6
+- id: web-search-free
+  name: dsh-free-search
+  config:
+    disabledEngines: []
+    bingMarket: zh-CN
+    provider: multi
+- id: vision-router
+  name: dsh-vision-router
+  config:
+    progressiveTools: false
+    onboardingSeen: true

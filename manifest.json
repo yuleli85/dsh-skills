@@ -1,6 +1,6 @@
 {
   "format": "dsh-git-backup/v1",
-  "createdAt": "2026-11-28T03:01:37.764Z",
+  "createdAt": "2026-12-02T21:55:34.978Z",
   "profile": "web",
   "machine": "DESKTOP-O7SU01A",
   "dshVersion": null,
@@ -21,28 +21,42 @@
   "modules": {
     "skills": {
       "label": "技能",
-      "files": 62,
-      "bytes": 8445474,
-      "count": 12
+      "files": 63,
+      "bytes": 8453186,
+      "count": 13
     },
     "plugins": {
       "label": "插件",
       "files": 3,
-      "bytes": 16429,
+      "bytes": 137881,
       "count": 3
     },
     "config": {
       "label": "配置",
-      "files": 1,
-      "bytes": 24028,
-      "count": 1
+      "files": 2,
+      "bytes": 27023,
+      "count": 2
     }
   },
   "totals": {
-    "files": 66,
-    "bytes": 8485931
+    "files": 68,
+    "bytes": 8618090
   },
   "files": [
+    {
+      "module": "config",
+      "root": "dsh",
+      "path": "AGENTS.md",
+      "size": 1440,
+      "sha256": "56bf317eb6a97f430344980f7a899a79ff5771542889ea4cec9e68daa1558a9c"
+    },
+    {
+      "module": "skills",
+      "root": "dshSkills",
+      "path": ".html_content_extract.SKILL.md.bak-20261202",
+      "size": 3374,
+      "sha256": "6a416d1001cb59d9d3aa31afd9da69a41cce6d74b71a1077c81a693e9a539c94"
+    },
     {
       "module": "skills",
       "root": "dshSkills",
@@ -145,8 +159,8 @@
       "module": "skills",
       "root": "dshSkills",
       "path": "html_content_extract/SKILL.md",
-      "size": 3374,
-      "sha256": "6a416d1001cb59d9d3aa31afd9da69a41cce6d74b71a1077c81a693e9a539c94"
+      "size": 3748,
+      "sha256": "6a8f6bcf1e0ca1628b26955ef921f1096d10ee7ba3f76f90d3dd1228c99e3c98"
     },
     {
       "module": "skills",
@@ -159,15 +173,15 @@
       "module": "skills",
       "root": "dshSkills",
       "path": "html_content_extract/scripts/extract_chapters.py",
-      "size": 5144,
-      "sha256": "d4dda6a082dee615eea136474330d4f95b7827743dadca4087944217e74ec954"
+      "size": 9108,
+      "sha256": "022754ae7825e7c49100b78b2287220ea67d4992a15778550eaaf2568cb7b2e4"
     },
     {
       "module": "skills",
       "root": "dshSkills",
       "path": "html_content_extract/skill.yaml",
       "size": 297,
-      "sha256": "2b0fafe4368e9209973bd3fbe4ba33241a02ee8190f580b1986b54108fe09869"
+      "sha256": "3c5838bb152f97d18a7ff198c18970ce7ca12042df4d3a7c12d1334a873374a2"
     },
     {
       "module": "skills",
@@ -327,22 +341,22 @@
       "module": "config",
       "root": "profile",
       "path": "cordis.patch.yml",
-      "size": 24028,
-      "sha256": "488738437813e858d41e8173b312af2036426694c8f74733a43e17c5d360b128"
+      "size": 25583,
+      "sha256": "1dc3418e5e638334edd8be0320f24258ea5ab1bdb91c99bcec8cbcc613355433"
     },
     {
       "module": "plugins",
       "root": "profile",
       "path": "package.json",
-      "size": 1583,
-      "sha256": "16d85714c361cf8221c22dff0ac3e0695a076dd477efc69e67725481809da3f8"
+      "size": 1972,
+      "sha256": "cbc307835ad51fb46df8a29741063179d1c1b2c066a14839f3baf0e1108305ad"
     },
     {
       "module": "plugins",
       "root": "profile",
       "path": "pnpm-lock.yaml",
-      "size": 14628,
-      "sha256": "988a74a1a155322cde0fa776b39b2fd1d3cb8e6fd1c4edbd63b44910ddf010c7"
+      "size": 135691,
+      "sha256": "c221381fa2976cbfecbad0276e73fc8e8a13eb7d9c323f159472e114655f4158"
     },
     {
       "module": "plugins",
